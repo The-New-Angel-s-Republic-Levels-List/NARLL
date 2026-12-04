@@ -1,5 +1,11 @@
 [ 
     {
+    "date": "2026-12-04",
+    "changes": [
+     "**Breather** and **Bidont Alert** have been swapped, with **Bidont Alert** now sitting above at ***#1***."
+    ]
+   },
+    {
     "date": "2026-11-20",
     "changes": [
      "**Stargazing** has been placed at ***#31***. This change pushes **Sahara** into the *legacy list*."
