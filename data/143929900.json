@@ -5,7 +5,7 @@
   "name": "BAILE",
   "author": "DeadXM",
   "tags": "\nWave",
-  "enjoyment": "7.2",
+  "enjoyment": "7.53",
   "notes": "markehls favorite level",
   "creators": [
     "DeadXM"
@@ -39,6 +39,12 @@
     },
     {
       "user": "ash8",
+      "link": "",
+      "percent": 100,
+      "hz": 0
+    },
+    {
+      "user": "nuller",
       "link": "",
       "percent": 100,
       "hz": 0

@@ -12,6 +12,13 @@
   ],
   "verifier": "mold",
   "verification": "https://youtu.be/siPpFRQ2dpA",
-  "records": [],
+  "records": [
+    {
+      "user": "Orey0",
+      "link": "",
+      "percent": 100,
+      "hz": 0
+    }
+  ],
   "nong": ""
 }
