@@ -12,6 +12,13 @@
   ],
   "verifier": "mold",
   "verification": "https://youtu.be/M3-RkxRQFXI",
-  "records": [],
+  "records": [
+    {
+      "user": "DeadXM",
+      "link": "",
+      "percent": 100,
+      "hz": 0
+    }
+  ],
   "nong": ""
 }
